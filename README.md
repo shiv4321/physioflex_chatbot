@@ -1,14 +1,15 @@
 ---
-title: Physio Flex
-emoji: 🚀
-colorFrom: purple
-colorTo: red
+title: Physio-Flex
+emoji: 🏃
+colorFrom: gray
+colorTo: indigo
 sdk: streamlit
 sdk_version: 1.42.2
-app_file: app.py
+app_file: src/app.py
 pinned: false
-license: apache-2.0
-short_description: Physio-flex is an AI agent that deals in physiotherapy
+thumbnail: >-
+  https://cdn-uploads.huggingface.co/production/uploads/67416a9706f2e52e3556570c/24C2U-iZbfg311-ncaSez.jpeg
+short_description: 'An helpful ai agent that deals in physiotherapy '
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
