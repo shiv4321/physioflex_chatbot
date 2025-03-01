@@ -5,7 +5,7 @@ from groq import Groq
 api_key = os.getenv("GROQ_API_KEY")
 
 if not api_key:
-    raise ValueError("API key not found. Please set it in the Hugging Face Secrets.")
+    raise ValueError("API key not found.")
 
 client = Groq(api_key=api_key)
 
