@@ -4,7 +4,7 @@ from utils import logger
 
 
 def page_config():
-     st.set_page_config(page_title="Physio Assist", layout="wide")
+     st.set_page_config(page_title="Physio Flex", layout="wide")
      logger.log("info","Configuring the page layout and title")
 
 def page_title():
